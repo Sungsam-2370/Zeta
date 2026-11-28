@@ -5372,6 +5372,23 @@
       "screens": 5
     },
     {
+      "name": "NIE_GEST",
+      "title": "Nier Gestalt Español",
+      "author": "LoLrD",
+      "version": "0.1.0",
+      "description": "Port Xbox 360",
+      "details": "IMPORTANTE: Juego parcheado al español por Luigi/Watximany - Grupo Magios de Switch Scene mediante la traducción de Team EOL NieR.\n\nHistoria y ambientación\n\nNieR Gestalt es una aventura de acción y rol que destaca por su historia emotiva, su ambientación oscura y sus personajes memorables.\n\nLa historia nos pone en la piel de Nier, un hombre que emprende un peligroso viaje con el objetivo de encontrar una cura para su hija Yonah, afectada por una misteriosa enfermedad conocida como el síndrome de la Necrosis Rúnica. Una búsqueda desesperada que lo llevará a descubrir los secretos de un mundo lleno de peligros y misterios.\n\nDurante su aventura conocerá a personajes como Grimoire Weiss, Kainé y Emil, que acabarán convirtiéndose en compañeros fundamentales de su viaje. La narrativa aborda temas como la pérdida, el sacrificio y los vínculos entre sus protagonistas.\n\nUn mundo misterioso. Explora diferentes regiones, pueblos y ruinas de una civilización aparentemente desaparecida, mientras descubres poco a poco los secretos que esconde este universo de fantasía oscura.\n\nJugabilidad y combate\n\nCombate de acción. Enfréntate a numerosos enemigos utilizando diferentes armas, principalmente espadas, y combina ataques físicos con habilidades mágicas proporcionadas por Grimoire Weiss.\n\nVariedad de situaciones. El juego combina combates en tercera persona con secuencias que incorporan diferentes perspectivas y estilos de juego, ofreciendo variedad a lo largo de la aventura.\n\nProgresión y exploración. Consigue nuevas armas, mejora tu equipamiento y desarrolla tus habilidades para hacer frente a los desafíos que encontrarás durante el viaje.\n\nNieR Gestalt es una aventura muy recomendable si buscas una historia profunda, personajes inolvidables y una experiencia de acción y rol que destaca especialmente por su narrativa y ambientación.\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupará ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta.\n\nINSTALACIÓN:\nEste programa es una aplicación Homebrew, después de descargarla la encontrarás en tu menú de aplicaciones en tu consola.\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP.\nInstala el NSP con tu programa de instalación de juegos favorito, por ejemplo, abre DBI, usa la opción explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu SD, selecciona el archivo del juego en NSP e instálalo. Así tendrás un acceso a la aplicación desde el menú principal de tu consola.",
+      "instalacion_directa": "http://205.209.102.107/Magios/Dir/NIE_GEST.nsp",
+      "license": "Español",
+      "category": "Ports",
+      "pagina": "http://github.com/LoLrD/nier-nx",
+      "binary": "none",
+      "filesize": 70101751,
+      "extracted": 70101751,
+      "updated": "18/09/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
