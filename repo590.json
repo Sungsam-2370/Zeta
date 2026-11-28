@@ -5354,6 +5354,24 @@
       "screens": 5
     },
     {
+      "name": "EME3D",
+      "title": "Pokemon Esmeralda 3DS Español",
+      "author": "Eonlynx",
+      "version": "0.5.0",
+      "description": "Port GBA-3DS",
+      "details": "Adaptado a español neutro por los Magios del Grupo Switch Scene\n\nIMPORTANTE: El juego trae vista panoramica 16:9, el boton Y activa o descativa los graficos Voxel (Simulador de graficos en 3D) , Con los botones ZL o ZR activas la velocidad de emulacion para ir mas rapido (4x), SI presionas ZL y ZR al mismo tiempo traba la velocidad en 4x y si vuelve a presionar ZL y ZR al mismo tiempo desactivas la velocidad, Presionar stick izquierdo muestra o oculta los FPS en pantalla,Presionar stick derecho cambia entre dia y noche o lo pone en automatico, boton menos del joy con puede equipar un item para su uso rapido, Uso de la pantalla tactil en menus y botones de batalla, presionado + o X activas el menu de configruacion del juego, ahi podras modifcar el angulo de inclinacion de la camara 3D, el zoom para acercar o alejar la vista segun tu gusto ademas de poder modificar alguna otra opcion\n\nEl port nativo Emerald 3DS es una de las mejores formas actuales de rejugar Pokémon Esmeralda, en lugar de limitarse a emular el juego, ofrece gráficos renovados y decenas de opciones de calidad de vida totalmente configurables\n\nApartado visual\n\nModo Voxel 3D estereoscópico. El juego permite alternar al instante entre la vista clásica en 2D y un entorno tridimensional con estilo de vóxeles. También incluye opciones para ajustar el ángulo de cámara, el nivel de acercamiento y un filtro de desenfoque para evitar la fatiga visual\n\nInterfaz táctil. Los menús tradicionales ahora viven en la pantalla táctil para ofrecer acceso directo al equipo Pokémon, la mochila, la Pokédex y un mapa interactivo de Hoenn\n\nCombates y mundo más vivos. Las batallas cuentan con una interfaz renovada que integra el entorno de fondo en 3D. Además, puedes activar la aparición de Pokémon salvajes visibles sobre la hierba y hacer que tu primer compañero te siga fuera de su Poké Ball\n\nJugabilidad y mejoras de calidad de vida\n\nExperiencia personalizable. Por defecto mantiene las reglas originales de la tercera generación, pero su menú de ajustes permite activar la división de ataques físicos y especiales de cuarta generación, un ciclo dinámico de día y noche y el reparto de experiencia para todo el equipo\n\nComodidad moderna. Incorpora avance rápido de hasta 4x que acelera las animaciones sin distorsionar la velocidad de la música. También permite usar máquinas ocultas (MO) sin ocupar espacios de movimientos, evolucionar Pokémon por nivel en lugar de por intercambio y utilizar un rastreador integrado para retos Nuzlocke\n\nHerramientas extra opcionales. Incluye un menú de trucos integrados para modificar la probabilidad de encuentros variocolor (shiny), acelerar la eclosión de huevos o conseguir dinero y objetos infinitos\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/EME3D.zip",
+      "instalacion": "forwarders/ports_juegos/Pokemon_Esmeralda3DS/Pokemon_Esmeralda3DS.nsp",
+      "license": "Español",
+      "category": "Ports",
+      "binary": "/switch/emerald-nx/emerald-nx.nro",
+      "pagina": "https://github.com/eonlynx/emerald-nx",
+      "filesize": 13725,
+      "extracted": 72902,
+      "updated": "01/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
