@@ -5480,6 +5480,24 @@
       "screens": 5
     },
     {
+      "name": "ZEMA3D",
+      "title": "TLoZ: Majora's Mask 3D",
+      "author": "Gustavo Henrique Rocha",
+      "version": "0.1.0",
+      "description": "Port PC-3DS",
+      "details": "Requiere Overclock\n\nEl menu de configuracion esta en Portugues, el juego esta en Español\n\nEl menu de configuracion se abre presionando L3 y R3 al mismo tiempo, si no quieren usar tanto overclock configuren la salidad de video a su gusto\n\nLa recompilación nativa de The Legend of Zelda: Majora's Mask 3D ofrece la versión más fluida y nítida del remake de Nintendo 3DS, aunque todavía arrastra algunas limitaciones de interfaz y de diseño propias del juego original. Este proyecto traslada el código de la portátil directamente sin depender de emuladores tradicionales\n\nRendimiento y fluidez superior. El port permite jugar a 60 FPS o más mediante interpolación de fotogramas, superando el límite original de 30 FPS. La respuesta de los controles se siente inmediata y elimina los tirones de la consola portátil\n\nAdaptación a una sola pantalla. El proyecto elimina la necesidad de una segunda pantalla táctil, integrando el inventario y el mapa en un diseño limpio de pantalla completa\n\nGráficos renovados y escalables. Utiliza renderizado por Vulkan para mostrar los modelos y texturas mejorados de 3DS en altas resoluciones y formato panorámico\n\nMejoras de calidad de vida del remake. Conserva las ventajas de la versión de 3DS, como el cuaderno de los Bomber actualizado, el guardado permanente en las estatuas de búho y la posibilidad de adelantar el tiempo a cualquier hora exacta\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew\nPara mantener los 30 FPS constantes en todos los niveles en modo portátil, se recomienda usar el perfil de rendimiento incluido (CPU a 1581 MHz, RAM a 1600 MHz y GPU a 460.8 MHz)\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/ZEMA3D.zip",
+      "instalacion": "forwarders/ports_juegos/TLoZ_MM3D/TLoZ_MM3D.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/mm3dre/mm3d_native_game.nro",
+      "pagina": "ttps://github.com/GustavoHenriqueRocha/MM3D-Switch",
+      "filesize": 859804,
+      "extracted": 1697870,
+      "updated": "02/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
