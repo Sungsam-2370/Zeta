@@ -19,24 +19,6 @@
       "screens": 5
     },
     {
-      "name": "SPECOPS",
-      "title": "Spec ops : The line",
-      "author": "Evgeniy Solomin",
-      "version": "v0.1",
-      "description": "Port Xbox 360 Recomp",
-      "details": "IMPORTANTE: Esta es una primera versión de prueba y no existe ningún lanzamiento público en github. No toméis este rendimiento como definitivo, ya que es probable que la persona que está trabajando en el proyecto publique una versión cuando sea completamente jugable. Al parecer, esta compilación procede de una persona llamada Evgeniy Solomin, por lo que todo el mérito y los créditos deben ser para él.\n\n \n\nRendimiento y Gráficos:\n\nCon las frecuencias de fábrica de Nintendo Switch, el juego funcionaba aproximadamente entre 20 y 24 FPS, con caídas puntuales hasta los 15 FPS. Durante los tiroteos, el rendimiento llegaba a bajar hasta los 10 FPS, por lo que resulta bastante difícil jugar en estas condiciones.Al aplicar overclock a la consola, el rendimiento mejora considerablemente, alcanzando aproximadamente entre 28 y 30 FPS. En su estado actual, es relativamente jugable con overclock.\n\nEl juego :\n\nSpec Ops: The Line es un shooter táctico en tercera persona ambientado en una Dubái devastada por una enorme tormenta de arena. Encarnamos al capitán Martin Walker, enviado junto a su equipo Delta para investigar la desaparición del coronel John Konrad y de los soldados estadounidenses que permanecían en la ciudad.\n\nLo que comienza como una misión de rescate se convierte progresivamente en una pesadilla donde las decisiones, la supervivencia y las consecuencias de la guerra ponen a prueba al protagonista y a sus compañeros.\n\nDestaca especialmente por su narrativa madura, su ambientación y una historia que cuestiona los clichés habituales de los videojuegos de acción militar.\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
-      "zip_url": "http://205.209.102.107/Magios/SPECOPS.zip",
-      "instalacion": "forwarders/ports_juegos/specops/specops.nsp",
-      "license": "Español",
-      "category": "Ports",
-      "binary": "/switch/specops/specops.nro",
-      "pagina": "N/A",
-      "filesize": 5618873,
-      "extracted": 5826842,
-      "updated": "20/09/2026",
-      "screens": 5
-    },
-    {
       "name": "TEKK6",
       "title": "Tekken 6",
       "author": "xsaja",
