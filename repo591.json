@@ -5521,6 +5521,28 @@
       "screens": 5
     },
     {
+      "name": "HAL2",
+      "title": "Halo 2",
+      "author": "Jhonfa",
+      "version": "0.1.1",
+      "description": "Port - XBOX 360",
+      "details": "IMPORTANTE: Port para Nintendo Switch realizado por Jhonfa, el juego puede tardar un poco en cargar durante el primer arranque, por favor no desesperen\n\nHalo 2 para Nintendo Switch es, indiscutiblemente, una de las mejores formas de revivir este legendario shooter en primera persona de 2004 en formato portátil, permitiéndote disfrutar de la icónica campaña del Jefe Maestro y el Inquisidor directamente en la consola híbrida\n\nA diferencia de depender de servicios en la nube o streaming desde una PC, este proyecto lleva la experiencia clásica de la época de Xbox directamente al hardware de Nintendo Switch, ofreciendo una experiencia inmersiva, adaptada a los controles de la consola y lista para jugar en cualquier lugar\n\nApartado Técnico y Gráficos\n\nVisuales Clásicos Adaptados: El juego conserva la atmósfera oscura, los escenarios emblemáticos como Nueva Mombasa o la Instalación 05 y el diseño artístico original que definió a toda una generación, escalando la imagen para verse nítida tanto en la pantalla portátil como en modo dock\n\nRendimiento y Controles: La adaptación está optimizada para aprovechar los Joy-Con y el Pro Controller, permitiendo apuntar y moverse con comodidad en los intensos tiroteos contra el Covenant. Para obtener la mayor estabilidad de fotogramas posible en zonas abiertas o batallas masivas con vehículos, se recomienda jugar con un perfil de overclock moderado en la consola\n\nJugabilidad y Experiencia Portátil\n\nEl port mantiene intacta la jugabilidad frenética, las físicas de vehículos como el Warthog o el tanque Scorpion y la inteligencia artificial que hicieron famoso al título original, ahora con la ventaja de poder pausar y retomar la partida al instante en modo portátil\n\nMecánicas Emblemáticas: Vuelve a disfrutar de novedades históricas de la franquicia como el uso de armas dobles (dual-wielding), el abordaje de vehículos enemigos en pleno movimiento, la letal Espada de Energía y la posibilidad de alternar la historia entre el Jefe Maestro y el Inquisidor a lo largo de sus 15 misiones de campaña\n\nContenido Incluido\n\nCampaña Completa Lista para Jugar: Esta versión ya viene preparada para disfrutar directamente sin configuraciones complejas, permitiéndote recorrer toda la historia desde la defensa de la Estación Cairo hasta el enfrentamiento final contra los Brutes\n\nHalo 2 en Nintendo Switch es una excelente muestra del alcance de la comunidad homebrew para rescatar joyas clásicas de otras consolas y adaptarlas a la experiencia portátil de Switch, brindando horas de acción y nostalgia sin igual\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Magios/HAL2.zip",
+      "instalacion": "forwarders/ports_juegos/Halo_2/Halo_2.nsp",
+      "license": "Español Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/HAL2/IDI_HAL2_Esp.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/HAL2/IDI_HAL2_Ingles.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/halo2/halo2.nro",
+      "pagina": "Mundo Switch",
+      "filesize": 8507716,
+      "extracted": 12862457,
+      "updated": "02/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
