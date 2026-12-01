@@ -5508,10 +5508,10 @@
       "instalacion": "forwarders/ports_juegos/Gears_Of_War/Gears_Of_War.nsp",
       "license": "Español - Multi idioma",
       "opciones": [
-      ["Español Latino", "http://.../ES.zip"]
-      ["Español España", "http://.../ES.zip"]
+      ["Español Latino", "http://.../ES.zip"],
+      ["Español España", "http://.../ES.zip"],
       ["Ingles", "http://.../ES.zip"]
-      ]
+      ],
       "category": "Ports",
       "binary": "/switch/gears-nx/gears-nx.nro",
       "pagina": "https://github.com/StevensND/Gears-NX",
