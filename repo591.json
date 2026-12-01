@@ -5508,9 +5508,9 @@
       "instalacion": "forwarders/ports_juegos/Gears_Of_War/Gears_Of_War.nsp",
       "license": "Español - Multi idioma",
       "opciones": [
-      ["Español Latino", "http://.../ES.zip"],
-      ["Español España", "http://.../ES.zip"],
-      ["Ingles", "http://.../ES.zip"]
+      ["Español Latino", "http://205.209.102.107/Luis/Idi/IDI_GEOW_Esp_Latino.zip"],
+      ["Español España", "http://205.209.102.107/Luis/Idi/IDI_GEOW_Esp_Hispano.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/IDI_GEOW_Ingles.zip"]
       ],
       "category": "Ports",
       "binary": "/switch/gears-nx/gears-nx.nro",
