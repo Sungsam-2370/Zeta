@@ -5521,6 +5521,24 @@
       "screens": 5
     },
     {
+      "name": "PMX",
+      "title": "Pokemon X",
+      "author": "Fulldex",
+      "version": "0.1.0",
+      "description": "Port 3DS",
+      "details": "Presionen el boton menos (-) o el Boton mas (+) de los joy cons para abrir el menu de configuracion del juego\n\nPokémon X es un punto de inflexión visual y mecánico para la franquicia al dar el salto definitivo al 3D en Nintendo 3DS. El juego brilla por su enorme variedad de criaturas disponibles y sus novedades jugables, consolidándose como una entrega muy entretenida pese a sus evidentes recortes de contenido\n\nSalto gráfico al 3D. El juego abandona los clásicos sprites para presentar entornos tridimensionales coloridos y modelos animados para cada criatura. La región de Kalos, inspirada en Francia, luce vibrante en lugares icónicos como Ciudad Luminalia.\n\nMegaevoluciones y tipo Hada. La introducción de las megaevoluciones revitalizó los combates al dar transformaciones temporales a criaturas clásicas. Además, el nuevo tipo Hada equilibró el dominio histórico de los Pokémon tipo Dragón\n\nPersonalización y funciones sociales. Por primera vez se permite cambiar la ropa y el estilo del protagonista, un detalle muy celebrado por la comunidad. También incluye el Poké Recreo para interactuar con el equipo y el Superentrenamiento para mejorar estadísticas fácilmente\n\nVariedad de criaturas. Kalos divide su registro en tres zonas distintas con más de 450 Pokémon disponibles desde antes de terminar la historia. Esto facilita armar equipos muy diversos desde el inicio\n\nPokémon X es una entrega encantadora, accesible y llena de nostalgia gracias a su enfoque en criaturas clásicas y nuevas mecánicas. Es ideal para quienes buscan una aventura fluida y visualmente atractiva, aunque dejará con ganas de más reto y profundidad narrativa a los jugadores veteranos\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/PMX.zip",
+      "instalacion": "forwarders/ports_juegos/PokemonX/PokemonX.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/pokemon-x/Pokemon X.nro",
+      "pagina": "Fuldex Discord",
+      "filesize": 1429047,,
+      "extracted": 2000239,
+      "updated": "23/09/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
