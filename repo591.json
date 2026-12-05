@@ -5656,6 +5656,24 @@
       "screens": 3
     },
     {
+      "name": "FAOV",
+      "title": "Fallout New Vegas",
+      "author": "CypherNoodle",
+      "version": "1.0.2",
+      "description": "Port Xbox360",
+      "details": "Fallout: New Vegas es considerado por gran parte de la crítica y los jugadores como el mejor juego de rol moderno de la franquicia, gracias a su narrativa ramificada y su respeto por las decisiones del usuario, el título traslada la acción al desierto del Mojave para ofrecer una experiencia mucho más política y cercana a los juegos clásicos de los años noventa\n\nHistoria y ambientación\n\nPremisa y tono. Encarnas a un mensajero que sobrevive a un disparo en la cabeza y recorre un Yermo con fuerte estética de wéstern postapocalíptico, humor negro y luces de neón\n\nFacciones complejas. El conflicto principal gira en torno al control de la presa Hoover entre la República de Nueva California, la Legión de César, el Señor House y una ruta independiente sin héroes ni villanos absolutos\n\nMisiones secundarias. Las historias opcionales destacan por su profundidad y suelen superar en escritura a la trama principal, conectando cada asentamiento con el pasado de sus habitantes\n\nCompañeros memorables. Los aliados cuentan con personalidades marcadas, traumas propios y misiones personales que reaccionan directamente a tus lealtades políticas\n\nJugabilidad y sistemas de rol\n\nLibertad de resolución. Casi cualquier desafío puede superarse mediante el combate, el sigilo, el hackeo o el diálogo si cuentas con el nivel adecuado en habilidades como Conversación o Ciencia.\n\nMejoras en el combate. Incorpora el apuntado con mira de hierro, distintos tipos de munición y modificaciones para armas que refinan la base heredada de Fallout 3\n\nProgresión y ventajas. Las perks exigen requisitos específicos y definen el estilo de juego de tu personaje en lugar de limitarse a simples aumentos porcentuales\n\nModo Difícil. Incluye una modalidad opcional de supervivencia que obliga a comer, beber, dormir y gestionar el peso de la munición\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/FAOV.zip",
+      "instalacion": "forwarders/ports_juegos/Fallout_NV/Fallout_NV.nsp",
+      "license": "Español",
+      "category": "Ports",
+      "binary": "/switch/fnv-nx/fnv.nro",
+      "pagina": "https://github.com/CypherNoodle/FNV-NX",
+      "filesize": 5125033,
+      "extracted": 5638778,
+      "updated": "04/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
