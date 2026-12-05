@@ -5594,7 +5594,7 @@
     },
     {
       "name": "FABL2",
-      "title": " Fable 2",
+      "title": "Fable 2",
       "author": "Ad0ky",
       "version": "0.0.3",
       "description": "Port PC-Xbox 360",
@@ -5609,6 +5609,46 @@
       "extracted": 9930455,
       "updated": "03/10/2026",
       "screens": 5
+    },
+    {
+      "name": "PMROU",
+      "title": "Poke Rogue",
+      "author": "silvershadowkat",
+      "version": "0.3.4",
+      "description": "Port PC-Psvita",
+      "details": "PokéRogue es un excelente fan game gratuito creado por Pagefault Games que fusiona el combate clásico de Pokémon con mecánicas roguelite sumamente adictivas. El juego elimina por completo la exploración tradicional para enfocarse al cien por ciento en oleadas continuas de batallas estratégicas y gestión de recursos\n\nRitmo frenético y sin relleno. Pasas directamente de un combate a otro a través de distintos biomas cada diez oleadas, eliminando los paseos largos y los diálogos innecesarios.\n\nProgresión permanente muy gratificante. Cada Pokémon que capturas desbloquea mejores estadísticas iniciales (IVs), habilidades pasivas y caramelos para reducir su coste en futuras partidas\n\nSistema de objetos acumulables. Al ganar cada combate eliges una recompensa aleatoria o gastas tu dinero en pociones, cebos para batallas dobles y objetos equipables que rompen las reglas habituales\n\nGran variedad de modos y mecánicas. Incluye un modo clásico de 200 pisos, carreras diarias con equipos fijos, un modo infinito y mecánicas como la fusión genética entre especies o máquinas gacha de huevos sin microtransacciones reales\n\nEstética nostálgica cuidada. Utiliza sprites animados inspirados en la quinta generación, adaptando incluso a las criaturas más modernas con animaciones propias\n\nEs una recomendación obligada si buscas un desafío táctico puro donde puedas probar sinergias locas y disfrutar del combate de Pokémon en sesiones rápidas\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/PMROU.zip",
+      "instalacion": "forwarders/ports_juegos/PokeRogue/PokeRogue.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/pokerogue-nx/pokerogue-nx.nro",
+      "pagina": "https://github.com/silvershadowkat/pokerogue-nx",
+      "filesize": 4241,
+      "extracted": 9381,
+      "updated": "03/10/2026",
+      "screens": 5
+    },
+    {
+      "name": "MKWIIKARTPAD",
+      "title": "Mario Kart Wii + RetroRewind",
+      "author": "KawaiiBunga",
+      "version": "1.0.0",
+      "description": "Port - Nintendo Wii",
+      "details": "Mario kart Wii en Español o Ingles tu eliges\n\nUNO DE LOS MARIO KARTS MAS QUERIDOS LLEGA A NUESTRA HIBRIDA FAVORITA, funciona de forma nativa en la Switch, con Retro Rewind incluido. No se trata de un emulador. El código PowerPC del juego se traduce a C++ por adelantado y se compila para la Switch, utilizando WiiCompiled y KartPad\n\n No requiere de overclock obligatoriamente. per un poco puede ayudar a suavizar la experiencia cuando el online anda intenso en pistas muy cargadas,o cuando se juega de a 4 en pantalla dividida.\n\nAl Arrancar podrás escoger entre el Mario kart Original (sin Online) y El mod Retro Rewind (con Online y sistema de Rangos).\n\nPuedes configurar muchas cosas curiosas en el retro rewind desde el menu de opciones nativo del propio mod, entre ellas poner el juego en español y poner el modo 30fps (Recomendado si vas a jugar de a 4 en local). ademas de acceder a otras opciones del menu del port apretando L + R3.\n\nError Conocido: Pasa Solo en Retro Rewind, el juego jugando offline Modo Grand Prix Se congela en la cinemática final de la premiación, basta con reiniciar. esto puede ser corregido en futuras actualizaciones. A DISFRUTAR.\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Magios/MKWIIKARTPAD.zip",
+      "instalacion": "forwarders/ports_juegos/MKWIIKARTPAD/MKWIIKARTPAD.nsp",
+      "license": "Español - Ingles",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/MKWIIKARTPAD/IDI_MKWIIKARTPAD_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/MKWIIKARTPAD/IDI_MKWIIKARTPAD_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "switch/mkw-launcher.nro",
+      "pagina": "https://github.com/KawaiiBunga/KartPadNX",
+      "filesize": 9522211,
+      "extracted": 4932038,
+      "updated": "03/10/2026",
+      "screens": 3
     },
     {
       "name": "ANDREASESP",
