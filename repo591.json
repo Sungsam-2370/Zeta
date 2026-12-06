@@ -5710,6 +5710,28 @@
       "screens": 5
     },
     {
+      "name": "TIMFP",
+      "title": "Time Splitters Future Perfect",
+      "author": "Zumoly",
+      "version": "0.0.1",
+      "description": "Port Xbox",
+      "details": "Texto y voces en Español e Ingles, El menu de configuracion se abre presionando al mismo tiempo el boton menos (-) y el boton mas (+) de los joy cons\n\nTimeSplitters: Future Perfect (2005) es el cierre de la trilogía original de Free Radical Design, destaca por combinar tiroteos arcade frenéticos, viajes en el tiempo, humor desenfadado y una enorme cantidad de contenido extra\n\nHistoria y viajes en el tiempo\n\nA diferencia de TimeSplitters 2, esta entrega apuesta por una campaña continua con 13 niveles centrada en el sargento Cortez, quien viaja por distintas épocas con cristales temporales para detener el origen de los TimeSplitters\n\nParadojas temporales: En buena parte de las misiones colaboras con tu yo del pasado o del futuro, repitiendo tramos desde otra perspectiva para evitar paradojas\n\nTono y referencias: Mezcla comedia ligera e irreverente con guiños claros a películas y juegos como Aliens, Jurassic Park, Indiana Jones, Resident Evil o Perfect Dark\n\nDuración: La campaña principal se completa en unas pocas horas (entre 4 y 12 según el ritmo y la dificultad), pero su atractivo va mucho más allá de la historia\n\nJugabilidad y arsenal\n\nEl juego mantiene la base rápida de la saga y adopta elementos que lo acercan a los shooters más modernos de su época, como las granadas como arma secundaria independiente (fragmentación, plasma y distorsión temporal) o los golpes cuerpo a cuerpo con cualquier arma\n\nDisparo y control: El apuntado es más preciso que en entregas previas, con modos de disparo alternativos ágiles y un arsenal variado de unas 40 armas, aunque algunos controles y la IA de los enemigos pueden sentirse anticuados hoy en día\n\nDiseño de niveles: El avance suele ser bastante lineal y sencillo, con pocas rutas alternativas o secretos profundos en los escenarios\n\nRejugabilidad y modos extra\n\nSu mayor fortaleza es todo lo que rodea a la campaña: alrededor de 150 personajes desbloqueables, modos Arcade y Desafío, pantalla dividida para cuatro jugadores y editor de mapas (Mapmaker)\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/TIMFP.zip",
+      "instalacion": "forwarders/ports_juegos/TimeSplitters_FP/TimeSplitters_FP.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/TIMFP/IDI_TIMFP_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/TIMFP/IDI_TIMFP_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/tsfpx/tsfpx-vulkan.nro",
+      "pagina": "https://github.com/Zumoly/tsfp-xbox-nx",
+      "filesize": 2869216,
+      "extracted": 4097320,
+      "updated": "05/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
