@@ -5732,6 +5732,25 @@
       "screens": 5
     },
     {
+      "name": "WIT2",
+      "title": "The Witcher 2: Assassins of Kings",
+      "author": "Recomp-nx",
+      "version": "0.1.46",
+      "description": "Port Xbox360",
+      "details": "IMPORTANTE Texto en español, se cambia al iniciar el juego en el menu principal (voces solo en ingles)\n\nThe Witcher 2: Assassins of Kings Enhanced Edition es una sobresaliente adaptación de rol occidental que traslada con éxito la profundidad narrativa y el mundo oscuro de PC a consola\n\nNarrativa y rejugabilidad\n\nHistoria madura y política. El juego abandona el tono blanco o negro para sumergir a Geralt de Rivia en una compleja red de intrigas reales, traiciones y dilemas morales sin respuestas fáciles\n\nDecisiones con impacto real. Tus elecciones dividen la campaña en dos rutas completamente distintas a partir del segundo acto y conducen a hasta 16 finales diferentes\n\nContenido ampliado. Esta edición incluye alrededor de cuatro horas adicionales de misiones, nuevos personajes, escenarios inéditos y más de 30 minutos de cinemáticas extra respecto al lanzamiento original\n\nJugabilidad y combate\n\nAdaptación al mando. CD Projekt RED rediseñó la cámara y los menús radiales para que jugar con el control de Xbox 360 resulte natural, aunque navegar por el inventario exige un breve periodo de adaptación\n\nCombate exigente y táctico. Las peleas requieren combinar espadas de acero y plata, señales mágicas, bombas y pociones preparadas antes de entrar en batalla\n\nCurva de dificultad inicial. Las primeras horas pueden sentirse duras para jugadores nuevos, pero esta versión añade un tutorial dedicado para explicar mejor sus mecánicas\n\nModos adicionales. Incorpora el desafío de supervivencia Arena y el Modo Oscuro, una dificultad extrema con equipo exclusivo\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/WIT2.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WITCHER2.zip",
+      "instalacion": "forwarders/ports_juegos/Witcher2/Witcher2.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/witcher2/witcher2.nro",
+      "pagina": "https://github.com/recomp-nx/tw2de_nx",
+      "filesize": 6501216,
+      "extracted": 8117349,
+      "updated": "05/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
