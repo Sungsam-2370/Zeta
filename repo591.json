@@ -5751,6 +5751,30 @@
       "screens": 5
     },
     {
+      "name": "TWAW",
+      "title": "The Warrios",
+      "author": "GorillaDEV",
+      "version": "0.1.5",
+      "description": "Port Xbox",
+      "details": "IMPORTANTE Puedes elegir entre texto en español e ingles, tambien pueden elegir el idioma al cargar el juego en el menu de seleccion de idiomas\n\nThe Warriors es una de las mejores adaptaciones cinematográficas de la historia de los videojuegos y una joya de culto creada por Rockstar Games, este título de acción callejera expande brillantemente la película homónima de 1979\n\nHistoria y ambientación\n\nPrecuela expandida. La campaña consta de 18 misiones principales que narran el ascenso de la banda en Coney Island tres meses antes de los sucesos del filme\n\nRecreación fiel. A partir de la misión 14, el juego adapta las escenas más icónicas de la película con las voces de varios actores originales y la banda sonora licenciada de los años 70\n\nAtmósfera neoyorquina. Los barrios están llenos de detalles decadentes, pandillas rivales con identidades visuales únicas y entornos altamente destructibles\n\nJugabilidad y mecánicas\n\nCombate beat 'em up contundente. Cada miembro de la pandilla tiene su propio estilo de lucha, agarres brutales y un medidor de furia para ejecutar remates devastadores\n\nUso de armas improvisadas. Puedes recoger prácticamente cualquier objeto de la calle como bates, tuberías, botellas o sillas para defenderte.\n\nÓrdenes de pandilla. El sistema de comandos permite dar instrucciones tácticas a tus compañeros para atacar en grupo, protegerse o dispersarse durante las trifulcas masivas.\n\nActividades callejeras. El título incluye minijuegos de precisión para pintar grafitis, robar radios de coches, asaltar tiendas y atracar peatones\n\nCooperativo local. Toda la campaña se puede disfrutar a pantalla dividida con un segundo jugador, además de contar con el modo Batalla para peleas campales personalizables\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/TWAW.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-1.zip",
+      "zip_url_3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/THEWARRIORS-2.zip",
+      "actualizacion": "http://205.209.102.107/Luis/Act/ACT_TWAW_015.zip",
+      "instalacion": "forwarders/ports_juegos/TheWarriors/TheWarriors.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/TWAW/IDI_TWAW_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/TWAW/IDI_TWAW_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/warriorsx/warriorsx.nro",
+      "filesize": 3879731,
+      "extracted": 5611551,
+      "updated": "05/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
