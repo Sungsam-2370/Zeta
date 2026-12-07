@@ -5798,6 +5798,28 @@
       "screens": 5
     },
     {
+      "name": "PPST",
+      "title": "Prince of Persia: The Sands of Time",
+      "author": "Barely a Gamer",
+      "version": "1.0.0",
+      "description": "Port Xbox",
+      "details": "Version Recomp, IMPORTANTE Texto y voces en español, ingles y otros idiomas, elige el que sea de tu agrado (en el menu de configuracion de rePOP podras tambien cambiar de idioma si lo deseas\n\nreSOT es una excelente recompilación estática de Prince of Persia: The Sands of Time para Xbox original que convierte el juego en una aplicación nativa, este proyecto ofrece una alternativa moderna y estable frente a los problemas técnicos de la versión clásica y la cancelación oficial del remake de Ubisoft\n\nEjecución nativa y fluida. El proyecto traduce el código original de Xbox para correr directamente sin necesidad de emuladores tradicionales\n\nFidelidad audiovisual. Mantiene intacta la iluminación volumétrica y los efectos atmosféricos propios de la versión de Xbox, que superaban visualmente al port original de computadora\n\nRendimiento estable. Al eliminar la sobrecarga de la emulación, reduce drásticamente los fallos de físicas y los problemas de compatibilidad con controles actuales\n\nProyecto en desarrollo. Al tratarse de un primer lanzamiento público comunitario, pueden surgir errores gráficos menores o detalles por pulir en configuraciones específicas\n\nMecánicas clásicas intactas. Conserva el excelente diseño de plataformas y retroceso temporal, aunque mantiene la cámara fija de 2003\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/PPST.zip",
+      "instalacion": "forwarders/ports_juegos/PoP_SandsOfTime/PoP_SandsOfTime.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/PPST/IDI_PPST_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/PPST/IDI_PPST_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/rePOP/rePOP.nro",
+      "pagina": "https://github.com/barelyagamer/rePOP-Switch",
+      "filesize": 2293136,
+      "extracted": 2536120,
+      "updated": "06/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
