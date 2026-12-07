@@ -5752,7 +5752,7 @@
     },
     {
       "name": "TWAW",
-      "title": "The Warrios",
+      "title": "The Warriors",
       "author": "GorillaDEV",
       "version": "0.1.5",
       "description": "Port Xbox",
@@ -5771,6 +5771,29 @@
       "binary": "/switch/warriorsx/warriorsx.nro",
       "filesize": 3879731,
       "extracted": 5611551,
+      "updated": "05/10/2026",
+      "screens": 5
+    },
+    {
+      "name": "AFRO",
+      "title": "Afro Samurai",
+      "author": "BWDB07",
+      "version": "0.1.0",
+      "description": "Port Xbox360",
+      "details": "IMPORTANTE texto en español e ingles (voces solo en ingles)\n\nAfro Samurai es una intensa obra de acción para adultos creada por Takashi Okazaki que mezcla la estética del Japón feudal con elementos futuristas, gore extremo y cultura hip hop, la franquicia destaca por su cruda historia de venganza, su estilo visual único y una banda sonora inolvidable\n\nLa trama se desarrolla en un mundo distópico donde el poder absoluto se rige por dos cintas legendarias\n\nLa regla de las cintas. Quien posee la cinta Número Uno es considerado un dios intocable, pero solo puede ser retado por el portador de la cinta Número Dos\n\nEl objetivo de Afro. Tras presenciar de niño el asesinato de su padre a manos de Justice, el taciturno guerrero obtiene la cinta Número Dos y emprende un viaje sangriento para reclamar su venganza\n\nEl contrapunto cómico. Afro apenas habla durante su travesía, por lo que su compañero imaginario Ninja Ninja aporta el humor y los diálogos frenéticos\n\nLo mejor\n\nApartado visual y animación. El estudio Gonzo logró una animación fluida y cinematográfica que prioriza los contrastes en blanco y negro resaltados por el rojo intenso de la sangre\n\nMúsica y elenco de lujo. El proyecto fue impulsado por Samuel L. Jackson, quien presta su voz tanto a Afro como a Ninja Ninja en la versión original, acompañado de una banda sonora compuesta por RZA de Wu-Tang Clan\n\nCoreografías de combate. Las batallas con katana son brutales, rápidas y altamente estilizadas, enfrentando espadas tradicionales contra ciborgs y armas de fuego\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/AFRO.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WH.zip",
+      "instalacion": "forwarders/ports_juegos/Afro_Samurai/Afro_Samurai.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/AFRO/IDI_AFRO_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/AFRO/IDI_AFRO_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/AFRO-nx/AFRO-nx.nro",
+      "pagina": "https://github.com/BWDB07/afro-nx",
+      "filesize": 3460300,
+      "extracted": 3558968,
       "updated": "05/10/2026",
       "screens": 5
     },
