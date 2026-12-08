@@ -5845,6 +5845,28 @@
       "screens": 5
     },
     {
+      "name": "ZELPH",
+      "title": "TLoZ: Phantom Hourglass Recomp",
+      "author": "Eladerino",
+      "version": "0.2.0",
+      "description": "Port DS",
+      "details": "IMPORTANTE Texto en español e  ingles, se cambia al iniciar el juego en el menu de configuracion del juego, el menu de configruacion se abre presionando al mismo tiempo el boton menos( - ) y el boton mas ( + ) de los joy con, configuren el juego a su gusto, El boton R3 o R3 presionando a la derecha simula el microfono o soplar respectivamente, las pantallas de arriba y abajo se pueden intercambiar presionando ZL o ZR, mantengan presionado Y mientras avanzan para caminar lento\n\nThe Legend of Zelda: Phantom Hourglass es una aventura de acción para Nintendo DS que funciona como secuela directa de The Wind Waker. Destaca por trasladar el estilo visual cel-shading y la temática pirata al formato portátil mediante un sistema de control basado completamente en la pantalla táctil y el micrófono de la consola\n\nHistoria y ambientación\n\nSecuela directa. Retoma el viaje de Link y Tetra tras los eventos de The Wind Waker, llevándolos a explorar un nuevo océano lleno de islas misteriosas y personajes carismáticos como el capitán Linebeck\n\nEstilo artístico. Conserva la estética de dibujo animado con proporciones expresivas y escenarios coloridos que disimulan bien las limitaciones técnicas de la Nintendo DS\n\nDuración accesible. La campaña principal ofrece alrededor de 20 a 31 horas de juego, convirtiéndose en una puerta de entrada amigable para jugadores nuevos en la franquicia\n\nJugabilidad y controles\n\nResoluciones y pantalla panorámica. Permite escalar los gráficos internos a 2x o 4x, añadir texto en alta definición y jugar en formatos de pantalla completa 16:9\n\nTasa de cuadros. Incluye una opción experimental para correr el juego a 60 cuadros por segundo\n\nSoporte para controles físicos. Integra opciones para jugar con cruceta y botones tradicionales, reduciendo la dependencia exclusiva de la pantalla táctil del título original\n\nPuntos de control en el Templo del Rey del Mar. Incorpora guardados rápidos internos diseñados específicamente para mitigar la frustración de repetir los pisos contrarreloj de la mazmorra principal.\n\nFunciones modernas. Añade 12 ranuras de guardado rápido (save states), un sistema integrado de 67 logros y configuraciones flexibles para visualizar la doble pantalla o el minimapa\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/ZELPH.zip",
+      "instalacion": "forwarders/ports_juegos/Zelda_Phantom/Zelda_Phantom.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/ZELPH/IDI_ZELPH_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/ZELPH/IDI_ZELPH_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/ph-recomp/ph-recomp.nro",
+      "pagina": "https://github.com/Eladerino/phantom-tracks-nx",
+      "filesize": 63451,
+      "extracted": 111462,
+      "updated": "06/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
