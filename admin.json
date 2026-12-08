@@ -1,6 +1,24 @@
 {
   "packages": [
     {
+      "name": "TBRB",
+      "title": "The_Beatles_ Rock_Band",
+      "author": "SantiBros",
+      "version": "1.0.0",
+      "description": "Port PC-Xbox 360",
+      "details": "IMPORTANTE: Es recomendable algo de overclock. Adaptacion a switch por SantiBros (Pepperland NX), el juego guarda shaders la primera vez que entras a un escenario por lo que puede tener un pequeño tiron inicial, no desesperen\n\nThe Beatles: Rock Band para Xbox 360 es, indiscutiblemente, una de las joyas musicales más queridas y cuidadas creadas por Harmonix, a pesar de haber quedado atrapada en consolas de séptima generación y de que sus servidores y tienda digital cerraran hace años por el vencimiento de las licencias musicales\n\nAunque el título nunca recibió una reedición moderna en consolas actuales, el trabajo de recompilación estática mediante ReXGlue SDK y el proyecto comunitario Pepperland NX permiten jugarlo hoy de forma nativa en Nintendo Switch sin depender de emulación en tiempo real\n\nA diferencia de una emulación tradicional —que exige una potencia bruta imposible para el hardware portátil de Nintendo—, esta versión traduce el código original de PowerPC de Xbox 360 directamente a ARM64 y utiliza un renderizador nativo en Vulkan, logrando una experiencia fluida y fiel al lanzamiento original de 2009\n\nApartado Técnico y Gráficos\n\nModelos y Escenarios: El estilo artístico onírico y las recreaciones históricas desde The Cavern Club y The Ed Sullivan Show hasta los estudios de Abbey Road se renderizan con total nitidez en pantalla, conservando toda la magia visual y las animaciones características de los cuatro de Liverpool\n\nRendimiento: El juego funciona a 30 fotogramas por segundo estables e incluso mejora al original permitiendo que la banda y el escenario se muevan a 30 actualizaciones por segundo en lugar de las 15 del juego base. Para disfrutarlo sin ralentizaciones desde la primera nota, se recomienda ajustar los relojes de la consola (CPU 1581 MHz y GPU 614.4 MHz) mediante sys-clk\n\nCaché de Shaders: La primera vez que visitas un escenario nuevo, el sistema compila los shaders en el momento, lo que provoca un leve tartamudeo único. Una vez guardados en la tarjeta SD, las siguientes sesiones cargan y corren con total suavidad\n\nAl tratarse de una adaptación no oficial enfocada en la preservación offline, se han eliminado los menús muertos de Xbox LIVE, los marcadores en línea y la tienda de música, dejando los menús limpios y directos para jugar\n\nJugabilidad y Control Modernizado\n\nEl gran acierto de esta adaptación para consola portátil radica en la comodidad de sus controles. Jugar títulos de Rock Band sin instrumentos de plástico solía ser incómodo, pero aquí se ha diseñado una experiencia pensada para mandos tradicionales\n\nEsta versión integra el modo Auto Strum por defecto en los Joy-Con y el Pro Controller: basta con pulsar el botón correspondiente al traste (ZL, L, R, ZR y B) en el momento exacto para que la nota suene automáticamente, usando el stick derecho para el efecto whammy. Si buscas el reto clásico, puedes desactivar el Auto Strum en los ajustes, personalizar cada botón a tu gusto y rasguear manualmente con la cruceta, además de disfrutar de soporte para vibración HD\n\nContenido y Modos de Juego\n\nEl juego base mantiene intacta su campaña histórica que recorre la trayectoria musical de la banda, el modo Partida Rápida, el entrenamiento vocal de armonías a tres voces y la galería de fotos y vídeos desbloqueables\n\nIdiomas y Personalización: Incluye soporte completo en español, inglés, francés, alemán e italiano detectando el idioma de tu consola, además de un menú de ajustes propio integrado en el menú principal para modificar resolución 3D, brillo, volumen y nombre de jugador\n\nThe Beatles: Rock Band es un homenaje irrepetible a la historia de la música que merecía seguir vivo más allá de la era de Xbox 360 y PlayStation 3, y el paso del tiempo solo ha aumentado su valor como pieza de colección\n\nGracias a esta adaptación nativa para Nintendo Switch, el resultado es una experiencia portátil extraordinaria. Logra equilibrar a la perfección el respeto absoluto por el arte y el sonido original de Harmonix con las mejoras de control y rendimiento necesarias para disfrutarlo hoy en cualquier lugar\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Magios/TBRB.zip",
+      "instalacion": "forwarders/ports_juegos/The_Beatles_ Rock_Band/The_Beatles_ Rock_Band.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/tbrb-nx/tbrb.nro",
+      "pagina": "https://github.com/SantiBros/Pepperland-NX",
+      "filesize": 4314591,
+      "extracted": 4700523,
+      "updated": "06/10/2026",
+      "screens": 5
+    },
+    {
       "name": "TEKK6",
       "title": "Tekken 6",
       "author": "xsaja",
@@ -15,7 +33,7 @@
       "pagina": "https://github.com/xsaja/tekken6-nx",
       "filesize": 7040561,
       "extracted": 7249717,
-      "updated": "20/09/2026",
+      "updated": "06/10/2026",
       "screens": 5
     },
     {
@@ -55,7 +73,7 @@
       "pagina": "https://github.com/banid0y/umvc3-switch",
       "filesize": 3182305,
       "extracted": 3613893,
-      "updated": "20/09/2026",
+      "updated": "06/10/2026",
       "screens": 5
     }
   ]
