@@ -5820,6 +5820,31 @@
       "screens": 5
     },
     {
+      "name": "PROT1",
+      "title": "Prototype 1",
+      "author": "Fungalspores",
+      "version": "1.5.0",
+      "description": "Port Xbox360",
+      "details": "IMPORTANTE texto en español, ingles y otros idiomas (voces solo en ingles)\n\nPrototype es un videojuego de acción y mundo abierto que destaca por ofrecer una experiencia frenética y brutal donde encarnas a un antihéroe con poderes biológicos casi ilimitados\n\nPremisa e Historia\n\nProtagonista amnésico. Controlas a Alex Mercer, un joven que despierta sin recuerdos en una morgue de la corporación genética Gentek en Manhattan justo antes de su autopsia\n\nConspiración viral. La trama gira en torno a un virus mutagénico que transforma a los ciudadanos en monstruos, enfrentando a Alex contra las fuerzas militares Blackwatch y la propia Gentek mientras busca la verdad sobre su origen\n\nNarrativa fragmentada. Gran parte del trasfondo de la historia se descubre mediante la mecánica de absorber a objetivos clave para robar sus recuerdos, aunque la crítica señaló que el guion principal resulta algo confuso y los personajes secundarios carecen de profundidad.\n\nJugabilidad y Poderes\n\nMovilidad extrema. Alex puede correr verticalmente por los rascacielos, dar saltos gigantescos, impulsarse en el aire y planear largas distancias por toda la isla de Manhattan\n\nArmas metamórficas. Su cuerpo se transforma según el combate mediante garras para cortar enemigos, puños martillo para destruir tanques, un látigo para ataques a distancia, una espada gigante y una armadura pesada\n\nMecánica de absorción. Consumir a civiles, soldados o infectados permite recuperar salud, adoptar su apariencia física para infiltrarse en bases militares y adquirir conocimientos técnicos para pilotar tanques y helicópteros\n\nProgresión constante. Al eliminar enemigos o completar actividades secundarias obtienes puntos de experiencia para desbloquear mejoras de salud, resistencia y nuevos ataques devastadores de biomasa\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/PROT1.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TL-1.zip",
+      "zip_url_3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/PROTOTYPE-2.zip",
+      "actualizacion": "http://205.209.102.107/Luis/Act/ACT_PROT1_150.zip",
+      "instalacion": "forwarders/ports_juegos/Prototype_1/Prototype_1.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/PROT1/IDI_PROT1_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/PROT1/IDI_PROT1_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/prototype-nx/prototype.nro",
+      "pagina": "https://github.com/fungalspores/prototype-switch",
+      "filesize": 6815744,
+      "extracted": 7272160,
+      "updated": "06/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
