@@ -5889,6 +5889,23 @@
       "screens": 5
     },
     {
+      "name": "FOUT3",
+      "title": "Fallout 3",
+      "author": "Yottalmoto",
+      "version": "1.0.2",
+      "description": "Port Xbox360",
+      "details": "IMPORTANTE voces y texto en español, incluye los DLC, se probo sin overclock aunque quizas algo de overclock sea recomendado\n\nFallout 3 es un influyente RPG de acción en mundo abierto que reinventó la franquicia al pasar de una vista isométrica por turnos a una perspectiva en primera y tercera persona, destaca por su atmósfera opresiva, su libertad de exploración y sus misiones secundarias\n\nHistoria y ambientación\n\nPremisa inicial. El jugador asume el papel de un habitante del Refugio 101 que debe abandonar la seguridad del búnker a los 19 años para buscar a su padre desaparecido en las ruinas de Washington D. C\n\nEl Yermo Capital. El escenario destaca por su tono desolado y retrofuturista, ofreciendo asentamientos memorables como Megatón y Rivet City\n\nNarrativa ambiental. Más allá de la campaña principal de 10 a 15 horas, el juego brilla al explorar otros refugios y ruinas donde se descubren historias perturbadoras mediante terminales y holocintas\n\nJugabilidad y sistema de rol\n\nSistema V.A.T.S. Permite pausar la acción para apuntar a extremidades específicas de los enemigos consumiendo puntos de acción, compensando un combate en tiempo real algo impreciso\n\nProgresión S.P.E.C.I.A.L. La evolución del personaje se basa en atributos clásicos, habilidades y extras (perks) con un límite de nivel 20 en el juego base o nivel 30 con la expansión Broken Steel.\n\nDecisiones y karma. Las elecciones morales y la relación con facciones como la Hermandad del Acero o el Enclave alteran el desarrollo de las misiones y el desenlace\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/FOUT3.zip",
+      "instalacion": "forwarders/ports_juegos/Fallout3/Fallout3.nsp",
+      "license": "Español",
+      "category": "Ports",
+      "binary": "/switch/f3nx/f3nx.nro",
+      "filesize": 7421510,
+      "extracted": 8382548,
+      "updated": "09/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
