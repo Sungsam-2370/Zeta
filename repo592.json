@@ -5906,6 +5906,73 @@
       "screens": 5
     },
     {
+      "name": "SSXTRES",
+      "title": "SSX 3",
+      "author": "sBananz",
+      "version": "1.2.2",
+      "description": "Port Xbox",
+      "details": "IMPORTANTE juego en español, ingles y otros idiomas, se cambia en el menu principal del juego\n\nSSX 3 para Xbox es uno de los mejores juegos de snowboarding arcade de la historia, combina velocidad extrema, trucos espectaculares y una montaña semiabierta que mantiene su frescura intacta\n\nJugabilidad y estructura\n\nMontaña conectada. El modo principal Conquer the Mountain permite descender de forma continua por tres picos distintos, conectando carreras, eventos de estilo libre y exploración sin pantallas de carga intermedias\n\nSistema de trucos y riesgo. Encadenar saltos, giros y deslizamientos llena el medidor Uber, desbloqueando maniobras aéreas imposibles en tres niveles de intensidad que culminan con impulso ilimitado\n\nProgresión y personalización. El dinero ganado en las pruebas sirve para mejorar las estadísticas del corredor, comprar nuevos trucos Uber, adquirir ropa y desbloquear canciones\n\nSonido y ambientación\n\nRadio en vivo. La emisora ficticia Radio BIG, conducida por DJ Atomika, reacciona dinámicamente a tus logros en la montaña y enlaza una banda sonora variada de rock, electrónica y hip-hop\n\nSensación de velocidad. El sonido del viento, el roce de la tabla sobre distintos tipos de nieve y la mezcla musical que se atenúa en el aire refuerzan la inmersión en cada salto\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/SSXTRES.nro.zip",
+      "instalacion": "forwarders/ports_juegos/SSX_3/SSX_3.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/SSXTRES/IDI_SSXTRES_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/SSXTRES/IDI_SSXTRES_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/ssx3nx/SSX3NX.nro",
+      "pagina": "https://github.com/sBananz/SSX3NX",
+      "filesize": 2013268,
+      "extracted": 2356970,
+      "updated": "09/10/2026",
+      "screens": 5
+    },
+    {
+      "name": "TIM2",
+      "title": "Time Splitters 2",
+      "author": "Zumoly",
+      "version": "0.0.8",
+      "description": "Port Xbox",
+      "details": "Texto en Español e Ingles (no olviden activar los subtitulos desde el menu del juego), El menu de configuracion se abre presionando al mismo tiempo el boton menos (-) y el boton mas (+) de los joy cons\n\nTimeSplitters 2 es considerado uno de los mejores juegos de disparos en primera persona de su generación gracias a su enorme variedad de contenido y su ritmo frenético. Desarrollado por Free Radical Design (estudio fundado por exmiembros de Rare que trabajaron en GoldenEye 007 y Perfect Dark), el título expande la fórmula original con una campaña de viajes en el tiempo y un modo multijugador sobresaliente\n\nHistoria y campaña\n\nPremisa de viajes en el tiempo. La historia inicia en el año 2401, donde el sargento Cortés viaja al pasado para recuperar cristales temporales antes de que los TimeSplitters alteren la historia\n\nDiez épocas distintas. Cada misión traslada al jugador a escenarios con estética, armas y enemigos propios, como Siberia en 1990, el Salvaje Oeste en 1853, Chicago en 1932 o Neo Tokio en 2019\n\nObjetivos dinámicos. Subir la dificultad no solo aumenta la resistencia de los enemigos, sino que añade nuevos objetivos y mayor complejidad a las misiones\n\nModo cooperativo. Toda la campaña se puede jugar de principio a fin a pantalla dividida para dos jugadores\n\nJugabilidad y modos de juego\n\nMultijugador de referencia. Soporta hasta cuatro jugadores a pantalla dividida con bots personalizables, una gran cantidad de modos y un editor de mapas para crear escenarios propios.\n\nContenido desbloqueable masivo. Incluye más de 120 personajes jugables, decenas de desafíos y ligas arcade que recompensan el progreso sin microtransacciones\n\nRitmo rápido y arcade. El control prioriza la velocidad de movimiento y la acción directa, heredando la estructura de objetivos clásicos de los títulos de Rare\n\nUn clásico imprescindible. A pesar de sus picos de dificultad y un inventario algo torpe, su gigantesca oferta de modos, humor y rejugabilidad lo mantienen como un referente del género\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/TIM2.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/T2.zip",
+      "instalacion": "forwarders/ports_juegos/TimeSplitters_FP/TimeSplitters_FP.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/TIM2/IDI_TIM2_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/TIM2/IDI_TIM2_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/ts2x/ts2x-vulkan.nro",
+      "pagina": "https://github.com/Zumoly/ts2-xbox-nx",
+      "filesize": 1297174,
+      "extracted": 1861857,
+      "updated": "09/10/2026",
+      "screens": 5
+    },
+    {
+      "name": "SHOUSE",
+      "title": "Sly Cooper Colección",
+      "author": "FridiNaTor1",
+      "version": "0.4.189",
+      "description": "Port PS2",
+      "details": "Trilogia Sly Cooper, incluye juegos en español, ingles y otros idiomas, se cambia en el menu principal del juego, Sly Cooper 1 y 2 son completamente jugables y multi idioma, Sly Cooper 3 es parcialmente jugable su desarrollo continua pero de momento solo en ingles, Se incluye Bentley's Hackpack,un videojuego recopilatorio de minijuegos, en él controlas a Bentley, el cerebro tecnológico de la banda, dentro de una sala recreativa en París para jugar versiones más difíciles de los minijuegos de hackeo\n\nSafeHouse es un lanzador y proyecto de ports nativos de la trilogia de Sly Cooper, permite jugar los títulos clásicos de PlayStation 2 sin emulación tradicional, ofreciendo un rendimiento fluido y mejoras modernas.\n\nLo mejor del proyecto\n\nRendimiento y resolución modernos. Soporta tasas de refresco desde 30 hasta 60 FPS o sin límite sin alterar la velocidad del juego, además de resoluciones panorámicas de hasta 16:9\n\nPersonalización y mods. Permite importar las 5,989 texturas en alta definición de The Sly Collection de PS3, reemplazar audio o videos y utilizar paquetes de texturas personalizados\n\nFunciones exclusivas. Integra un menú de depuración para controlar a Carmelita, guardias o jefes, volar el helicóptero de Bentley libremente, repetir misiones y usar hasta 30 ranuras de guardado\n\nCatálogo incompleto. Sly Cooper and the Thievius Raccoonus y Sly 2: Band of Thieves son jugables de principio a fin, mientras que Sly 3: Honor Among Thieves aún está en fase de reconstrucción y no es completamente funcional\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/SHOUSE.zip",
+      "instalacion": "forwarders/ports_juegos/SlyCooper_SafeHouse/SlyCooper_SafeHouse.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/SHOUSE/IDI_SHOUSE_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/SHOUSE/IDI_SHOUSE_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/SafeHouse/SafeHouse.nro",
+      "pagina": "https://github.com/FridiNaTor1/SafeHouse",
+      "filesize": 10026590,
+      "extracted": 13424116,
+      "updated": "09/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
