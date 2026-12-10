@@ -5973,6 +5973,28 @@
       "screens": 5
     },
     {
+      "name": "MKDS",
+      "title": "Mario Kart DS + CTGP Nitro",
+      "author": "xflipperkast",
+      "version": "1.0.0",
+      "description": "Port DS",
+      "details": "Elige entre texto en Español o Ingles, El juego trae incluido CTGP Nitro, un mod de Mario Kart DS que conserva los circuitos originales y agrega una gran cantidad de circuitos y juego en linea que hacen aun mas grande el juego, ademas desde el menu de configuracion pueden activar cheats, modificar la plantilla de las pantallas , resolucion y muchas cosas mas, El menu de configuracion se abre presionando al mismo tiempo el boton menos (-) del joy con y presionando la palanca izquierda L3\n\nMario Kart DS es uno de los títulos más influyentes de la franquicia y el estándar de oro para las entregas portátiles de Nintendo. Lanzado originalmente en 2005 para Nintendo DS, destacó por introducir las copas retro, el juego en línea y un modo misiones único que aún hoy sigue siendo el favorito de muchos jugadores\n\nMario Kart DS destaca por ofrecer una experiencia sumamente fluida a 60 cuadros por segundo que combinó por primera vez cuatro copas inéditas con cuatro copas retro rescatadas de entregas clásicas, además de introducir un exclusivo y adictivo Modo Misiones con retos de habilidad y combates contra jefes. A esto se suma una selección de karts con estadísticas únicas, un editor de emblemas personalizados, un radar táctil en la pantalla inferior para vigilar objetos enemigos en tiempo real y un multijugador revolucionario para su época con juego en línea y partidas locales usando un solo cartucho\n\nAdemas incluye CTGP Nitro. Mario Kart DS: CTGP Nitro es la modificación hecha por fans más ambiciosa y completa para el clásico de Nintendo DS, ya que conserva intacta la excelente jugabilidad original a 60 cuadros por segundo mientras expande el contenido hasta alcanzar un total de 104 pistas (sumando 72 circuitos personalizados y retro de otras entregas a los 32 originales) junto con nuevas arenas de batalla. Además, incorpora aspectos alternativos para los corredores —como Boshi, Peachette o Paper Dry Bones—, música personalizada y herramientas muy útiles para jugadores competitivos como un velocímetro en pantalla y un indicador para el turbo de salida prolongado, resulta una descarga imprescindible por tener todo desbloqueado desde el inicio y mantener activo el multijugador en línea mediante servidores alternativos\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/MKDS.zip",
+      "instalacion": "forwarders/ports_juegos/MarioKart_DS/MarioKart_DS.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/MKDS/IDI_MKDS_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/MKDS/IDI_MKDS_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/MKDS_RE_NX/MKDS_RE_NX.nro",
+      "pagina": "https://github.com/xflipperkast/MKDS_RE_NX",
+      "filesize": 57206,
+      "extracted": 85473,
+      "updated": "08/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
