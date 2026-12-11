@@ -6086,6 +6086,26 @@
       "screens": 5
     },
     {
+      "name": "MALUINSI",
+      "title": "M & L: Bowser's Inside Story + Bowser Jr.'s Journey",
+      "version": "1.0.3",
+      "description": "Port 3DS",
+      "details": "IMPORTANTE tu eliges el idioma entre español e ingles (Tambien puedes elegir mas idiomas desde el menu de configuracion del juego) con R3 alternas la plantilla de la vista de las emulacion de las dos pantallas, el menu de configuracion se abra presionado el boton mas (+) y el boton menos (-) de los joycon al mismo tiempo, la primera vez que cargue puede tardar pues cargara shaders\n\nMario & Luigi: Bowser's Inside Story + Bowser Jr.'s Journey para Nintendo 3DS es una revisión sólida de uno de los mejores RPG de la franquicia, aunque llega con compromisos técnicos importantes frente al título original de Nintendo DS de 2009. El paquete conserva el humor brillante y el ingenioso diseño de niveles de la campaña principal, pero reduce la tasa de cuadros a 30 FPS e incluye una campaña secundaria con un combate repetitivo\n\nLa campaña principal (Bowser's Inside Story)\n\nPremisa y humor. La historia arranca con una epidemia llamada redonditi que infla a los habitantes del Reino Champiñón y lleva a Bowser a tragarse accidentalmente a Mario, Luigi y la princesa Peach. Los diálogos destacan por la personalidad arrogante de Bowser y las intervenciones cómicas del villano Grácovitz\n\nJugabilidad dual. La aventura alterna entre Bowser explorando el mundo exterior en perspectiva cenital y los hermanos Mario resolviendo acertijos de plataformas en 2D dentro de su organismo. Las acciones internas de Mario y Luigi estimulan los músculos o nervios de Bowser para que supere obstáculos en el exterior\n\nSistema de combate por turnos. El juego mantiene las peleas dinámicas donde pulsar botones en el momento exacto potencia los ataques y permite esquivar o contraatacar. Bowser lucha usando golpes de fuego, embestidas con la pantalla táctil y su habilidad de aspirar enemigos para que los fontaneros los rematen desde adentro\n\nBatallas de colosos mejoradas. Los combates en los que Bowser crece a tamaño gigante sustituyen el incómodo uso del micrófono de DS por controles táctiles en la pantalla inferior. Estos encuentros ofrecen cámaras más cinematográficas y mecánicas pulidas inspiradas en entregas posteriores de 3DS\n\nEl modo extra (Bowser Jr.'s Journey)\n\nHistoria paralela. Esta campaña adicional dura alrededor de 15 horas y narra el viaje de Bowser Jr. y los Koopalings en busca de una cura para los secuaces afectados por la redonditis. El guion desarrolla el carácter del joven príncipe mientras aprende a valorar el trabajo en equipo\n\nCombate estratégico automático. Las peleas funcionan como escaramuzas en tiempo real basadas en un triángulo de debilidades entre tropas aéreas, terrestres y a distancia. Una vez formada la escuadra, las unidades luchan por su cuenta y la intervención del jugador se limita a pulsar botones en momentos puntuales para activar habilidades especiales\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/MALUINSI.zip",
+      "instalacion": "forwarders/ports_juegos/MarioLuigi_InsideBowser/MarioLuigi_InsideBowser.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/MALUINSI/IDI_MALUINSI_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/MALUINSI/IDI_MALUINSI_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/3ds-nx/marioluigi.nro",
+      "filesize": 668244,
+      "extracted": 891402,
+      "updated": "11/10/2026",
+      "screens": 0
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
