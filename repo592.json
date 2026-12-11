@@ -6060,6 +6060,32 @@
       "screens": 5
     },
     {
+      "name": "DEPO",
+      "title": "Deadpool",
+      "author": "BanhMi93P",
+      "version": "1.0.3",
+      "description": "Port Xbox360",
+      "details": "Tu eliges el idioma entre español e ingles (tambien puedes editar el arhico .toml en tu SD para mas idiomas)\n\nDeadpool es una aventura de acción en tercera persona irreverente y divertida que destaca por capturar a la perfección el humor negro del personaje\n\nHistoria y humor\n\nPremisa metanarrativa. El juego plantea que el propio Deadpool obliga al estudio a desarrollar un videojuego sobre él, rompiendo constantemente la cuarta pared.\n\nGuion descontrolado. La trama gira en torno a una cacería contra Mister Sinister y ofrece diálogos explícitos, humor absurdo y las clásicas voces internas del protagonista\n\nCameos de Marvel. Personajes como Wolverine, Rogue, Psylocke, Domino y Death aparecen en la aventura con situaciones cómicas que aprovechan la falta de filtros del antihéroe\n\nActuación de voz. Cuenta únicamente con doblaje en inglés interpretado magistralmente por Nolan North, acompañado de una excelente traducción en los subtítulos al español que adapta bien sus chistes\n\nJugabilidad y combate\n\nAcción híbrida. Combina combates cuerpo a cuerpo tipo hack and slash (usando katanas, sais y martillos) con disparos en tercera persona y secciones sencillas de plataformas\n\nistema de progresión. Permite recolectar puntos de Deadpool para desbloquear y mejorar armas, combos, salud y habilidades especiales\n\nDiseño repetitivo. La variedad de enemigos es limitada y los enfrentamientos tienden a volverse monótonos, con picos de dificultad algo desequilibrados en la recta final\n\nDuración breve. Completar la campaña principal toma entre 5 y 8 horas, ofreciendo un valor de rejugabilidad moderado a través de sus niveles de dificultad desbloqueables\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/DEPO.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/DW.zip",
+      "zip_url_3": "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-2.zip",
+      "zip_url_4": "https://github.com/erobles546/apps/releases/download/new/DP-Base-PARTE-3.zip",
+      "actualizacion": "http://205.209.102.107/Luis/Act/ACT_DEPO_103.zip",
+      "instalacion": "forwarders/ports_juegos/DeadPool/DeadPool.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/DEPO/IDI_DEPO_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/DEPO/IDI_DEPO_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/deadpool-nx/deadpool.nro",
+      "pagina": "https://github.com/BanhMi93P/deadpool-nx",
+      "filesize": 5452595,
+      "extracted": 5815282,
+      "updated": "11/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
