@@ -6036,6 +6036,30 @@
       "screens": 5
     },
     {
+      "name": "RSV",
+      "title": "Rainbow Six Vegas",
+      "author": "ipungsx",
+      "version": "0.1.13",
+      "description": "Port PC-Xbox360",
+      "details": "IMPORTANTE: Menu de onfiguracion grafica ( ZL , ZR , - ), configuren el juego a su gusto, algo de overclock es requerido, juego en español, ingles e idiomas soportados, el juego tarda en cargar unos segundos al iniciar no desesperen\n\nTom Clancy's Rainbow Six: Vegas para Xbox 360 es, sin duda, una de las entregas tacticas mas intensas y recordadas de la septima generacion, logrando trasladar la esencia estrategica de la saga a los casinos y calles luminosas de la ciudad del pecado\n\nAunque Ubisoft nunca lanzo una adaptacion oficial de este clasico para Nintendo Switch, este proyecto comunitario basado en ReXGlue permite disfrutar de la version original de Xbox 360 de forma nativa en la consola hibrida, demostrando hasta donde puede llegar la ingenieria inversa y la preservacion de videojuegos\n\nA diferencia de los emuladores tradicionales que requieren una potencia bruta enorme para traducir instrucciones en tiempo real, esta adaptacion recompila el ejecutable original de PowerPC directamente a codigo nativo de Switch utilizando el motor grafico deko3d, logrando una experiencia fluida y sorprendentemente estable\n\nApartado Técnico y Gráficos\n\nModelos y Texturas: El juego conserva toda la ambientacion cinematografica del motor Unreal Engine 3 de la epoca, con efectos de iluminacion volumetrica, reflejos en los casinos y modelados detallados que lucen geniales en la pantalla portatil de la consola\n\nRendimiento y Opciones Graficas: Al pulsar ZL + ZR + Menos en cualquier momento de la partida se despliega un completo menu grafico integrado que permite ajustar la resolucion interna (desde 360p hasta 720p), activar escalado FSR 1.0 con ajuste de nitidez, modificar la frecuencia de la GPU en modo portatil, activar anti-aliasing FXAA y visualizar un contador de FPS en tiempo real\n\nShaders Precompilados: El port incluye una tuberia de shaders compilados especificamente para el chip Tegra X1 de Nintendo Switch, evitando los molestos tirones durante los tiroteos y explosiones mas exigentes\n\nAl tratarse de una recompilacion fan-made en desarrollo activo, se recomienda bajar la resolucion al 75% (540p) y activar FSR 1.0 si juegas en modo portatil para mantener una tasa de cuadros completamente solida sin sacrificar nitidez en los bordes\n\nJugabilidad y Control Tactico\n\nEl mayor atractivo de Rainbow Six: Vegas radica en su impecable sistema de cobertura dinamica y combate tactico en primera persona, donde cada bala cuenta y avanzar sin planificar significa una derrota segura\n\nEsta version se adapta de maravilla a los controles de Nintendo Switch. La transicion fluida entre la vista en primera persona y la cobertura en tercera persona permite asomarse por las esquinas, disparar a ciegas y dar ordenes rapidas a tu escuadron con total precision usando los dos sticks analógicos y los gatillos de la consola\n\nContenido y Campaña\n\nEl port mantiene integra la apasionante campaña principal protagonizada por Logan Keller y su equipo Rainbow, recorriendo escenarios iconicos como el casino Calypso, la presa Fremont o las azoteas de Las Vegas\n\nOrdenes de Escuadron y Equipamiento: Conserva todo el arsenal personalizable, las gafas de vision nocturna y termica, la camara serpiente para espiar por debajo de las puertas antes de realizar una entrada tactica y la posibilidad de coordinar asaltos simultaneos con tus compañeros\n\nTom Clancy's Rainbow Six: Vegas en Nintendo Switch es una verdadera joya tecnica creada por la comunidad, logrando traer de vuelta uno de los mejores shooters tacticos de Xbox 360 a un formato totalmente portatil\n\nUn titulo imprescindible para los amantes de la accion estrategica que buscan revivir la tension de los asaltos tacticos en cualquier lugar, con opciones graficas modernas que exprimen al maximo el hardware de la consola\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola (recuerda abrir el menu Homebrew manteniendo pulsado R sobre un juego instalado para tener acceso completo a la memoria RAM)\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Magios/RSV.zip",
+      "zip_url_2": "http://205.209.102.107/Magios/RSV_2.zip",
+      "actualizacion": "http://205.209.102.107/Luis/Act/ACT_RSV_013.zip",
+      "instalacion": "forwarders/ports_juegos/Rainbow_Six_Vegas/Rainbow_Six_Vegas.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/RSV/IDI_RSV_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/RSV/IDI_RSV_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/r6v-nx/r6v.nro",
+      "pagina": "https://github.com/ipungsx/TCRSVx360-Port-Switch",
+      "filesize": 6074015,
+      "extracted": 7224504,
+      "updated": "10/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
