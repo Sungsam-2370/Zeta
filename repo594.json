@@ -6107,11 +6107,11 @@
     },
     {
       "name": "GOW3",
-      "title": "God of War 3",
+      "title": "God of War 3 Remastered",
       "author": "KaueSantosOFC",
       "version": "0.1.0",
-      "description": "Port PS3",
-      "details": "God of war 3\n\nMenu de configuracion presionando boton mas (+) y boton menos(-) de los joy con al mismo tiempo\n\nIMPORTANTE: Al inciar presionen Y para generar por primera vez los shaders, tardara como 45 min, pero hara que el juego vaya mas fluido, algo de overclock es necesario para poder jugar mas estable\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "description": "Port PS4",
+      "details": "Se puede elegir entre cargar en Español o Ingles el juego, tambien pueden cambiar el idioma desde el menu del juego, como extra se traduce el menu de configruacion del juego al español, Es posible que al abrirlo tengan que cerrar y volver a intentar abrirlo esto es normal\n\nMenu de configuracion presionando boton mas (+) y boton menos(-) de los joy con al mismo tiempo\n\nIMPORTANTE: Al inciar presionen Y para generar por primera vez los shaders, tardara como 45 min, pero hara que el juego vaya mas fluido, algo de overclock es necesario para poder jugar mas estable\n\nGod of War III Remastered es una excelente versión técnica del cierre de la trilogía griega original. Ofrece un rendimiento fluido y todo el contenido descargable previo\n\nCombate brutal y épico. Mantiene la jugabilidad frenética de tipo hack and slash con armas icónicas, ejecuciones violentas y enfrentamientos colosales contra los dioses del Olimpo\n\nContenido incluido. Integra de serie todos los DLC lanzados en PS3 (trajes alternativos, desafíos del exilio y arenas de combate), además de añadir un Modo Foto para capturar la acción.\n\nDuración y ritmo. La campaña ofrece entre 10 y 12 horas de acción intensa intercalada con rompecabezas que equilibran el ritmo de la aventura\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
       "zip_url": "http://205.209.102.107/Luis/GOW3.zip",
       "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-1.zip",
       "zip_url_3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-2.zip",
@@ -6125,6 +6125,10 @@
       "zip_url_11": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/GW-10.zip",
       "instalacion": "forwarders/ports_juegos/GoW3/GoW3.nsp",
       "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/GOW3/IDI_GOW3_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/GOW3/IDI_GOW3_ING.zip"]
+      ],
       "category": "Ports",
       "binary": "/switch/gow3/gow3_switch.nro",
       "pagina": "https://github.com/KaueSantosOFC/OlympusPort",
