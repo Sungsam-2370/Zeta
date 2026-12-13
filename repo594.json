@@ -6143,13 +6143,17 @@
       "author": "Erikssen04",
       "version": "1.0.0",
       "description": "Port WiiU",
-      "details": "IMPORTANTE el menu de configuracion se abra presionado el boton R3 y el boton menos (-) del joycon al mismo tiempo, la primera vez que cargue puede tardar pues cargara shaders\n\nTekken Tag Tournament 2\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "details": "IMPORTANTE Tu eliges si jugar con textos en español o ingles, el menu de configuracion se abra presionado el boton R3 y el boton menos (-) del joycon al mismo tiempo, la primera vez que cargue puede tardar pues cargara shaders\n\nTekken Tag Tournament 2\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
       "zip_url": "http://205.209.102.107/Luis/TETATU2.zip",
       "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-1.zip",
       "zip_url_3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-2.zip",
       "zip_url_4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/TK-3.zip",
       "instalacion": "forwarders/ports_juegos/TekkenTagTournament2/TekkenTagTournament2.nsp",
       "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/TETATU2/IDI_TETATU2_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/TETATU2/IDI_TETATU2_ING.zip"]
+      ],
       "category": "Ports",
       "binary": "/switch/ttt2-nx/ttt2-nx.nro",
       "pagina": "https://github.com/Erikssen04/ttt2-nx",
