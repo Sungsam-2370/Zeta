@@ -6199,6 +6199,24 @@
       "screens": 5
     },
     {
+      "name": "CASADRE",
+      "title": "Castlevania the Adventure Rebirth",
+      "author": "Sodasoba1",
+      "version": "0.2.0",
+      "description": "Port WiiWare",
+      "details": "Castlevania: The Adventure ReBirth es una reimaginación en 2D del clásico de Game Boy de 1989, desarrollada por M2 y lanzada originalmente en WiiWare en 2009. El título transforma por completo una de las entregas más lentas de la franquicia en un Classicvania ágil, exigente y visualmente atractivo.\n\nJugabilidad y Mecánicas\n\nControles mejorados. Christopher Belmont se mueve con una fluidez muy superior al título original de Game Boy, permitiendo ajustar ligeramente su trayectoria en el aire o elegir un estilo de salto rígido clásico en las opciones\n\nArmas secundarias de regreso. A diferencia del juego de 1989 que carecía de ellas, aquí vuelven herramientas icónicas como el hacha, la cruz bumerán, el agua bendita y la daga mediante el uso de corazones\n\nPotenciador temporal del látigo. Recoger mejoras permite disparar bolas de fuego desde el látigo por tiempo limitado, regulado por una barra verde en pantalla\n\nDiseño de niveles con rutas alternas. Las 6 fases combinan progresión lineal con llaves ocultas que abren caminos secundarios dentro del mismo nivel para fomentar la rejugabilidad\n\nDificultad personalizable. El menú permite configurar el número de vidas iniciales y el nivel de dificultad para adaptar el reto sin perder su esencia arcade\n\nApartado Audiovisual\n\nArte pixelado estilo 16 bits. Presenta sprites detallados, animaciones fluidas y escenarios góticos que recuerdan a la época de Super Nintendo y Sega Genesis\n\nBanda sonora remezclada. Incluye arreglos enérgicos de temas clásicos de toda la franquicia, no solo de la entrega portátil original\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/CASADRE.zip",
+      "instalacion": "forwarders/ports_juegos/Castlevania_Adventure_ReBirth/Castlevania_Adventure_ReBirth.nsp",
+      "license": "Ingles",
+      "category": "Ports",
+      "binary": "/switch/CastlevaniaNX/castlevania.nro",
+      "pagina": "https://github.com/sodasoba1/castlevania-rebirth-recomp-switch",
+      "filesize": 45418,
+      "extracted": 56757,
+      "updated": "12/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
