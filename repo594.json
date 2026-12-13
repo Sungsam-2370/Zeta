@@ -6221,6 +6221,26 @@
       "screens": 5
     },
     {
+      "name": "ZETRIHE",
+      "title": "The Legend of Zelda: Tri Force Heroes",
+      "version": "1.0.0",
+      "description": "Port 3DS",
+      "details": "IMPORTANTE tu eliges el idioma entre español e ingles (Tambien puedes elegir mas idiomas desde el menu de configuracion del juego) con R3 alternas la plantilla de la vista de las emulacion de las dos pantallas, el menu de configuracion se abra presionado el boton mas (+) y el boton menos (-) de los joycon al mismo tiempo, la primera vez que cargue puede tardar pues cargara shaders\n\nThe Legend of Zelda: Tri Force Heroes para Nintendo 3DS es una entrega derivada enfocada en la acción cooperativa por niveles que destaca por sus puzles ingeniosos y su sistema de trajes. Lanzado en octubre de 2015, reutiliza el motor gráfico y los controles ágiles de A Link Between Worlds para ofrecer mazmorras directas sin exploración de mundo abierto\n\nPremisa y estructura\n\nTrama ligera y cómica. La historia transcurre en Pasarela (Hytopia), un reino obsesionado con la moda donde una bruja maldijo a la princesa obligándola a vestir unas mallas negras ajustadas. El argumento funciona como una excusa humorística para encadenar fases sin la épica habitual de la franquicia\n\nProgresión por niveles. El juego elimina el mapa interconectado tradicional y se divide en 8 mundos con 4 zonas cada uno, sumando 32 niveles principales divididos en varias pantallas de acción. También incluye la expansión gratuita Gruta de los retos con 40 desafíos consecutivos centrados en el combate\n\nJugabilidad y mecánicas principales\n\nFormación de tótem. La mecánica central consiste en apilar a los tres Links uno encima del otro para formar torres humanas. Esto permite alcanzar interruptores elevados, cruzar abismos y golpear a jefes o enemigos altos\n\nCorazones compartidos y objetos fijos. Los tres héroes comparten una única barra de vida, lo que obliga a coordinarse para evitar el fracaso grupal. Al inicio de cada nivel se asignan objetos específicos (como el arco, bombas o el cañón de viento) con barra de magia ilimitada en lugar de munición, diseñando cada reto alrededor de esas herramientas\n\nSistema de trajes. Al superar fases y desafíos especiales (como jugar a contrarreloj o con menos vida) se obtienen materiales para confeccionar más de 23 atuendos en la tienda de Madame Sastria. Cada traje otorga habilidades pasivas o mejoras notables, como disparar tres flechas a la vez con el traje Kokiri o evitar resbalar en el hielo\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/ZETRIHE.zip",
+      "instalacion": "forwarders/ports_juegos/zeldatriforce/zeldatriforce.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/ZETRIHE/IDI_ZETRIHE_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/ZETRIHE/IDI_ZETRIHE_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/3ds-nx/thelegendofzeldatriforce.nro",
+      "filesize": 509536,
+      "extracted": 674625,
+      "updated": "12/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
