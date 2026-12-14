@@ -6266,6 +6266,24 @@
       "screens": 5
     },
     {
+      "name": "HALIOF",
+      "title": "Half Life - Opposing Force",
+      "author": "FWGS",
+      "version": "0.21.0",
+      "description": "Port PC",
+      "details": "Half Life Opposing Force con voces y textos en Español, Puede existir cargas entre el cambio de escenas (asi es el juego)\n\nCONTROLES CONFIGURADOS: A en la switch - usar objetos o interacturar cen el juego, B en la switch - realizar Saltos, Y en la switch - recarga las armas, X en la switch - activar o desactivar la linterna, Poner pausa en el juego con el boton + (mas) del joycon derecho, Cambiar de armas rapidamente apretando el boton izquierda en el Dpad  y derecha en el Dpad, Salir del juego es con el boton - (menos) del joycon izquierdo les regresara al menu principal, usar el arma principal con el boton ZR, usar el arma secundaria con el boton ZL, Regresar a la ultima arma utilizada con el boton R, Agacharse con el boton L, Stick derecho usar la camara libre, Stick ixquierdo para moverse, Realizar un Guardado Rapido del avance con el boton arriba del Dpad (el juego tiene guardado automatico pero nunca esta demas hacer guardados rapidos)\n\nHalf-Life: Opposing Force (1999) es una expansión sobresaliente que reinventa el incidente de Black Mesa al ponerte en las botas de uno de los soldados enviados originalmente para silenciar el complejo\n\nPremisa y Ambientación\n\nPerspectiva invertida. Controlas al cabo Adrian Shephard de la unidad militar HECU, viviendo los eventos de la invasión de forma paralela a Gordon Freeman pero recorriendo sectores inéditos y más desolados de las instalaciones\n\nTono más oscuro y opresivo. El avance transmite una constante sensación de supervivencia y aislamiento, atravesando laboratorios destruidos, túneles oscuros y zonas bajo asedio mientras tu propio escuadrón es superado\n\nJugabilidad y Novedades\n\nEscuadrones aliados con roles. A diferencia del juego base, puedes liderar a otros marines que te asisten en combate, incluyendo médicos que curan tus heridas e ingenieros capaces de abrir puertas selladas con sopletes\n\nArsenal ampliado y creativo. Incorpora armas militares como el rifle de francotirador o la ametralladora pesada M249, además de herramientas orgánicas como el Barnacle Grapple para balancearte y el cañón desplazador para teletransportarte o desintegrar enemigos\n\nNuevas amenazas. Además de las criaturas clásicas de Xen, te enfrentas a los letales comandos de operaciones encubiertas (Black Ops) y a la Raza X, una facción alienígena agresiva con enemigos rápidos y muy resistentes\n\nMecánicas de exploración. Introduce el uso de visión nocturna en lugar de la linterna tradicional y la posibilidad de trepar por cuerdas y cables para resolver acertijos de entorno\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/HALIOF.zip",
+      "instalacion": "forwarders/Half_Life_OpposingForce/Half_Life_OpposingForce.nsp",
+      "license": "Español",
+      "category": "Ports",
+      "binary": "/switch/Half_Life_OF/Half_Life_OF.nro",
+      "pagina": "https://github.com/FWGS/xash3d-fwgs",
+      "filesize": 465652,
+      "extracted": 934617,
+      "updated": "15/10/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
