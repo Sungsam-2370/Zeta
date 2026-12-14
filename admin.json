@@ -14,10 +14,6 @@
       "zip_url_4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-4.zip",
       "instalacion": "forwarders/ports_juegos/WatchDogs/WatchDogs.nsp",
       "license": "Español - Multi idioma",
-      "opciones": [
-      ["Español", "http://205.209.102.107/Luis/Idi/WATDOG/IDI_WATDOG_ESP.zip"],
-      ["Ingles", "http://205.209.102.107/Luis/Idi/WATDOG/IDI_WATDOG_ING.zip"]
-      ],
       "category": "Ports",
       "binary": "/switch/watchdogs-nx/watchdogs_nx.nro",
       "pagina": "https://github.com/BanhMi93P/watchdogs-nx",
