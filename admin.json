@@ -1,28 +1,6 @@
 {
   "packages": [
     {
-      "name": "WATDOG",
-      "title": "Watch Dogs",
-      "author": "BanhMi93P",
-      "version": "1.0.0",
-      "description": "Port Xbox360",
-      "details": "IMPORTANTE tu eliges el idioma entre español e ingles\n\nWatch Dogs ofrece una sólida experiencia de mundo abierto centrada en el sigilo y el hackeo\n\nJugabilidad y Mundo Abierto\n\nMecánicas de hackeo. El uso del smartphone para manipular el sistema ctOS de Chicago (semáforos, cámaras, puentes y dispositivos enemigos) es el mayor acierto del título, permitiendo resolver los enfrentamientos mediante el sigilo táctico en lugar de depender únicamente de los disparos\n\nVariedad de contenido. La campaña consta de 5 actos y alrededor de 39 a 40 misiones principales (unas 18 a 25 horas de duración), complementadas por contratos secundarios, minijuegos y experiencias virtuales\n\nHistoria y Ambientación\n\nProtagonista. La trama sigue la venganza personal de Aiden Pearce tras la muerte de su sobrina; aunque el universo hiperconectado de la ciudad está bien planteado\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
-      "zip_url": "http://205.209.102.107/Luis/WATDOG.zip",
-      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-1.zip",
-      "zip_url_3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-2.zip",
-      "zip_url_4": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-3.zip",
-      "zip_url_5": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/WG-4.zip",
-      "instalacion": "forwarders/ports_juegos/WatchDogs/WatchDogs.nsp",
-      "license": "Español - Multi idioma",
-      "category": "Ports",
-      "binary": "/switch/watchdogs-nx/watchdogs_nx.nro",
-      "pagina": "https://github.com/BanhMi93P/watchdogs-nx",
-      "filesize": 12163481,
-      "extracted": 12163481,
-      "updated": "13/10/2026",
-      "screens": 5
-    },
-    {
       "name": "GTA5",
       "title": "Grand Theft Auto V",
       "author": "LoLrD",
