@@ -6364,6 +6364,24 @@
       "screens": 5
     },
     {
+      "name": "ANICITWII",
+      "title": "Animal Crossing - City Folk",
+      "author": "Cosmicbrownieabuser",
+      "version": "0.1.0",
+      "description": "Port Wii",
+      "details": "IMPORTANTE El idioma del juego lo da el idioma de la consola, si la consola esta en español el juego estara en español\n\nAnimal Crossing City Folk\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/ANICITWII.zip",
+      "instalacion": "forwarders/ports_juegos/AnimalCrossing_CityFolks/AnimalCrossing_CityFolks.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/suitcase/Suitcase.nro",
+      "pagina": "https://github.com/cosmicbrownieabuser/suitcase-switch",
+      "filesize": 331549,
+      "extracted": 363456,
+      "updated": "15/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
