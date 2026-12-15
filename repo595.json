@@ -6382,6 +6382,26 @@
       "screens": 5
     },
     {
+      "name": "SPIEDGE",
+      "title": "Spiderman - Edge of Time",
+      "author": "boraeskicioglu",
+      "version": "1.0.0",
+      "description": "Port Xbox360",
+      "details": "Spiderman Edge of Time\n\nEl idioma lo da el idioma actual de la consola, si tu consola esta en español los textos estaran en español (Audio solo en Ingles), Menu de configuracion presionando al mismo tiempo los botones L, R, y el boton menos(-) del joycon\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/SPIEDGE.zip",
+      "zip_url_2": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-1.zip",
+      "zip_url_3": "https://pub-b56ab034fab943febb4e39eb1d5d4ca0.r2.dev/SE-2.zip",
+      "instalacion": "forwarders/ports_juegos/Spiderman_EdgeTime/Spiderman_EdgeTime.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/edge-of-time-nx/eot_native_deko.nro",
+      "pagina": "https://github.com/boraeskicioglu/edge_of_time",
+      "filesize": 5347737,
+      "extracted": 5347737,
+      "updated": "15/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
