@@ -6402,6 +6402,24 @@
       "screens": 5
     },
     {
+      "name": "POKGAMCU",
+      "title": "Pokemon Colosseum + Gale of Darness XD",
+      "author": "Gabantax",
+      "version": "0.7.1",
+      "description": "Port Gamecube",
+      "details": "Pokémon Colosseum y Pokémon XD: Gale of Darknes\n\nOrre Launcher (anteriormente conocido como Colosseum Launcher) es una aplicación diseñada para compilar, configurar y ejecutar de forma nativa los ports de Pokémon Colosseum y Pokémon XD: Gale of Darknes, transforma la experiencia clásica de GameCube en una entrega moderna\n\nLo mejor\n\nRendimiento nativo y mejoras visuales. Ejecuta ambos títulos de forma nativa con soporte para pantalla panorámica, tasas de 30 o 60 sin alterar la velocidad real del juego, y un paquete opcional de 7,498 texturas reescaladas a 4× (además de compatibilidad con paquetes personalizados de Dolphin)\n\nExpansión masiva de generaciones y mecánicas. Permite activar Pokémon de las generaciones 4 a la 7 (hasta Zeraora), incluir el tipo Hada, aplicar reglas de combate modernas (como la división físico/especial de cuarta generación o mecánicas de X/Y y Sol/Luna), e incorporar Megaevoluciones, Regresión Primigenia y Movimientos Z (generando los modelos desde una ROM propia de Pokémon Battle Revolution o Sol/Luna).\n\nHerramientas de personalización y calidad de vida. Integra un editor de historia para modificar equipos enemigos, Pokémon Oscuros, tiendas y diálogos, un randomizador integrado con semillas compartibles, opción de avance rápido (hasta 8×), repartir experiencia para todo el equipo, 32 cajas de PC y múltiples ranuras de guardado con copias de seguridad automáticas.\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/POKGAMCU.zip",
+      "instalacion": "forwarders/ports_juegos/PokemonORRE/PokemonORRE.nsp",
+      "license": "Ingles",
+      "category": "Ports",
+      "binary": "/switch/orre-launcher/orre-launcher.nro",
+      "pagina": "https://github.com/Gabantax/orre-launcher-nx",
+      "filesize": 2786623,
+      "extracted": 3007028,
+      "updated": "18/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
