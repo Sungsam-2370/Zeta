@@ -6420,6 +6420,46 @@
       "screens": 5
     },
     {
+      "name": "MEXDIV",
+      "title": "Mega Man X Dive",
+      "author": "Nagaa95",
+      "version": "1.0.0",
+      "description": "Port Android",
+      "details": "IMPORTANTE el idioma del juego incluye español y otros idiomas, el juego cargara el idioma de acuerdo al idioma de laconsola, si tu consola esta en español el juego estara en español\n\nMega Man X DiVE Offline es un híbrido de plataformas 2D y RPG de acción clásica con toques RPG. Conserva los movimientos característicos de la saga como saltos, disparos, dashes y uso de sables, sumando disparo en 360 grados con apuntado automático opcional y dos habilidades especiales (skills) únicas por personaje\n\nDesbloqueo 100% jugable. Todo el catálogo de más de 100 personajes, armas y cartas se obtiene jugando e intercambiando tres monedas internas (zeni, metales y cupones) que se consiguen de forma ilimitada en la campaña y eventos\n\nEnorme cantidad de contenido. Incluye una campaña principal con más de 130 niveles en dificultades normal y difícil, los 175 pisos del Elevador Orbital Jakob, modo carrera y eventos temporales de la versión original rejugables en cualquier momento tras alcanzar el nivel 60\n\nGran dosis de fan service. Reúne personajes, jefes, armas y música nostálgica de prácticamente todas las subsagas de Capcom: Classic, X, Zero, ZX, Battle Network (EXE), Star Force y Legends\n\nPreservación de la historia. Permite jugar de principio a fin la trama ambientada en el ciberespacio Deep Log junto a las guías RiCO y ViA, contenido que de otro modo se habría perdido tras el cierre de los servidores en línea\n\nPersonalización profunda. Puedes combinar distintas armaduras, chips de jefes, cartas de mejora y superataques (Dive Triggers) para adaptar el estilo de combate a tus preferencias\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/MEXDIV.zip",
+      "instalacion": "forwarders/ports_juegos/MegaManXDiVE/MegaManXDiVE.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/xdive/xdive_nx.nro",
+      "pagina": "https://github.com/NaGaa95/xdive_nx",
+      "filesize": 1868404,
+      "extracted": 2226334,
+      "updated": "18/12/2026",
+      "screens": 5
+    },
+    {
+      "name": "PPWWH",
+      "title": "Prince of Persia : Warrior Within",
+      "author": "Barelyagamer",
+      "version": "0.1.0",
+      "description": "Port Xbox360",
+      "details": "IMPORTANTE el menu de configuracion se abre apretando el boton mas (+) y el boton menos (-) de los joy con al mismo tiempo, podran cambair configruaciones basicas del juego asi como la activacion de algunos cheats si lo desean, los botones A/B estan invertidos\n\nPrince of Persia : Warrior Within\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/PPWWH.zip",
+      "instalacion": "forwarders/ports_juegos/PoP_WW/PoP_WW.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/PPWWH/IDI_PPWWH_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/PPWWH/IDI_PPWWH_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/reWW/WarriorWithin.nro",
+      "pagina": "https://github.com/barelyagamer/reWW-switch",
+      "filesize": 2608225,
+      "extracted": 2992593,
+      "updated": "23/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
