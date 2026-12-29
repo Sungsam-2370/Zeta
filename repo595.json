@@ -6522,6 +6522,28 @@
       "screens": 5
     },
     {
+      "name": "SWRSTRES",
+      "title": "Star Wars: Rogue Squadron III - Rebel Strike",
+      "author": "digdat0",
+      "version": "1.0.3",
+      "description": "Port GameCube",
+      "details": "IMPORTANTE Activa los subtitulos desde el menu del juego para seguir mejor la historia, Elige entre tener el menu y textos del juego en esapñol o ingles, el menu de configuracion se abre apretando el boton menos (-) del joy con, podran cambiar configruaciones basicas del juego, Incluye paquete de texturas en HD (Gracias a General_Han_Solo), estan activadas por defecto, desactivalas desde el menu de configuraciones si lo crees necesario\n\nStar Wars: Rogue Squadron III - Rebel Strike\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/SWRSTRES.zip",
+      "instalacion": "forwarders/ports_juegos/Rogue_Squadron_3/Rogue_Squadron_3.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/SWRSTRES/IDI_SWRSTRES_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/SWRSTRES/IDI_SWRSTRES_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/RebelStrike-NX/RebelStrike-NX.nro",
+      "pagina": "https://github.com/digdat0/RogueLeaderNX",
+      "filesize": 1724769,
+      "extracted": 2238458,
+      "updated": "29/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
