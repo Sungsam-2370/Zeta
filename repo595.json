@@ -6500,6 +6500,28 @@
       "screens": 5
     },
     {
+      "name": "PPTTR",
+      "title": "Prince of Persia : The Two Thrones",
+      "author": "Barelyagamer",
+      "version": "1.0.0",
+      "description": "Port Xbox360",
+      "details": "IMPORTANTE el menu de configuracion se abre apretando el boton mas (+) y el boton menos (-) de los joy con al mismo tiempo, podran cambair configruaciones basicas del juego asi como la activacion de algunos cheats si lo desean, los botones A/B estan invertidos\n\nPrince of Persia : The Two Thrones,\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/PPTTR.zip",
+      "instalacion": "forwarders/ports_juegos/PoP_TT/PoP_TT.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/PPTTR/IDI_PPTTR_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/PPTTR/IDI_PPTTR_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/reT2T/TwoThrones.nro",
+      "pagina": "https://github.com/barelyagamer/reT2T-switch",
+      "filesize": 2327837,
+      "extracted": 2631148,
+      "updated": "29/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
