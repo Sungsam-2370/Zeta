@@ -6460,6 +6460,28 @@
       "screens": 5
     },
     {
+      "name": "METROTRIGY",
+      "title": "Metroid Prime Trilogy",
+      "author": "Jrigdon1",
+      "version": "1.0.0",
+      "description": "Port Wii",
+      "details": "IMPORTANTE Multi idioma incluyendo los 3 juegos en español, se puede cambiar el idioma y otras configuraciones desde le menu de configuraciones, el menu de configuraciones se abre presionando el boton mas (+) y el boton menos (-) al mismo tiempo\n\nMetroid Prime Trilogy\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/METROTRIGY.zip",
+      "instalacion": "forwarders/ports_juegos/MP_Trilogy/MP_Trilogy.nsp",
+      "license": "Español - Multi idioma",
+      "opciones": [
+      ["Español", "http://205.209.102.107/Luis/Idi/METROTRIGY/IDI_METROTRIGY_ESP.zip"],
+      ["Ingles", "http://205.209.102.107/Luis/Idi/METROTRIGY/IDI_METROTRIGY_ING.zip"]
+      ],
+      "category": "Ports",
+      "binary": "/switch/primetrilogy/trilogy.nro",
+      "pagina": "https://github.com/jrigdon1/PrimeTrilogyNX",
+      "filesize": 7182502,
+      "extracted": 8024372,
+      "updated": "28/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
