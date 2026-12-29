@@ -6482,6 +6482,24 @@
       "screens": 5
     },
     {
+      "name": "DRIDOZ",
+      "title": "Drill Dozer",
+      "author": "Lemasterxar5",
+      "version": "1.0.0",
+      "description": "Port GBA",
+      "details": "IMPORTANTE Multi idioma, el idioma esta definido por el idioma de la consola, incluye español, se puede cambiar el idioma y otras configuraciones desde le menu de configuraciones, el menu de configuraciones se abre presionando las palancas R3 y L3 al mismo tiempo\n\nDrill Dozer\n\n\nDESCARGA:\nDebes tener al menos 3 veces el espacio del tamaño del archivo, el archivo no ocupara ese espacio, pero es necesario tener el espacio disponible para descargar, descomprimir e instalar, tenlo en cuenta\n\nINSTALACIÓN:\nEste programa es una aplicacion Homebrew, después de descargar la encontraras en tu menu de aplicaciones en tu consola\nPara tener un acceso desde la pantalla principal, hemos incluido un acceso directo (forwarder) en formato NSP\ninstala el nsp con tu programa de instalación de juegos favoritos, por ejemplo, abre DBI, usa la opcion explorar tarjeta SD, busca la carpeta forwarders en la raíz de tu sd, selecciona el archivo del juego en nsp e instalalo, asi tendrás un acceso a la aplicacion desde el menu principal de tu consola",
+      "zip_url": "http://205.209.102.107/Luis/DRIDOZ.zip",
+      "instalacion": "forwarders/ports_juegos/Drill_Dozer/Drill_Dozer.nsp",
+      "license": "Español - Multi idioma",
+      "category": "Ports",
+      "binary": "/switch/primetrilogy/trilogy.nro",
+      "pagina": "https://github.com/lemasterxar5/re-dozer",
+      "filesize": 11784,
+      "extracted": 46758,
+      "updated": "29/12/2026",
+      "screens": 5
+    },
+    {
       "name": "ANDREASESP",
       "title": "Mod Latino - GTA San Andreas",
       "author": "ZainEsc - Magotakon",
